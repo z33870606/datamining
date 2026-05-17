@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+pyvenv.cfg
+
+# Data and Datasets
+data/*.csv
+src/dataset.csv
+
+# Experiment Results and Visualizations
+*.png
+experiment_results.png
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
